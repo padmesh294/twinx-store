@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="Saddle Leather Valet Catchall Tray">
+  <defs>
+    <radialGradient id="stoneBg" cx="35%" cy="28%" r="80%">
+      <stop offset="0%" stop-color="#f7f2e7"/>
+      <stop offset="55%" stop-color="#ebe1cf"/>
+      <stop offset="100%" stop-color="#d8ccb7"/>
+    </radialGradient>
+    <linearGradient id="beigeWall" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e3d5be"/>
+      <stop offset="50%" stop-color="#c6b191"/>
+      <stop offset="100%" stop-color="#9e8768"/>
+    </linearGradient>
+    <linearGradient id="charcoalBed" x1="15%" y1="15%" x2="85%" y2="85%">
+      <stop offset="0%" stop-color="#2e3036"/>
+      <stop offset="100%" stop-color="#191a1e"/>
+    </linearGradient>
+    <linearGradient id="goldRivet" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f5e7c3"/>
+      <stop offset="55%" stop-color="#c8a96a"/>
+      <stop offset="100%" stop-color="#8b6928"/>
+    </linearGradient>
+    <filter id="softShadow" x="-20%" y="-20%" width="150%" height="150%">
+      <feDropShadow dx="18" dy="26" stdDeviation="18" flood-color="#2c251b" flood-opacity="0.24"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="800" fill="url(#stoneBg)"/>
+  <line x1="0" y1="615" x2="800" y2="570" stroke="#c8bba4" stroke-width="1.5" opacity="0.55"/>
+
+  <!-- Isometric / Perspective Architectural Valet Tray -->
+  <g filter="url(#softShadow)">
+    <!-- Outer Saddle Beige Base -->
+    <polygon points="150,350 470,220 670,400 350,565" fill="url(#beigeWall)" stroke="#8c7557" stroke-width="2"/>
+    <!-- Front Raised Sides -->
+    <polygon points="150,350 350,565 350,605 150,390" fill="#a89070"/>
+    <polygon points="350,565 670,400 670,440 350,605" fill="#927b5c"/>
+
+    <!-- Inner Charcoal Suede Cushion Bed -->
+    <polygon points="200,358 465,250 618,392 355,522" fill="url(#charcoalBed)"/>
+    <!-- Inner stitched perimeter -->
+    <polygon points="218,361 464,262 600,389 356,508" fill="none" stroke="#4f525a" stroke-width="1.5" stroke-dasharray="6 6"/>
+
+    <!-- Corner Pinched Leather Ears & Champagne Gold Snaps -->
+    <!-- Top-Left -->
+    <circle cx="176" cy="354" r="10" fill="url(#goldRivet)" stroke="#6d511c" stroke-width="1"/>
+    <!-- Top-Right -->
+    <circle cx="468" cy="236" r="10" fill="url(#goldRivet)" stroke="#6d511c" stroke-width="1"/>
+    <!-- Bottom-Right -->
+    <circle cx="644" cy="398" r="10" fill="url(#goldRivet)" stroke="#6d511c" stroke-width="1"/>
+    <!-- Bottom-Left -->
+    <circle cx="352" cy="544" r="10" fill="url(#goldRivet)" stroke="#6d511c" stroke-width="1"/>
+
+    <!-- Subtle Champagne Twin Bar Stamp on Suede Bed -->
+    <g transform="translate(409 386) rotate(-25)">
+      <line x1="-20" y1="-5" x2="20" y2="-5" stroke="#c8a96a" stroke-width="2.2" stroke-linecap="round"/>
+      <line x1="-14" y1="4" x2="14" y2="4" stroke="#8f7848" stroke-width="1.8" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>

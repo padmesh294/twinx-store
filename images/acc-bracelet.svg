@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="Duality Braided Clasp Bracelet">
+  <defs>
+    <radialGradient id="stoneBg" cx="35%" cy="28%" r="80%">
+      <stop offset="0%" stop-color="#f7f2e7"/>
+      <stop offset="55%" stop-color="#ebe1cf"/>
+      <stop offset="100%" stop-color="#d8ccb7"/>
+    </radialGradient>
+    <linearGradient id="goldClasp" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f6e9c8"/>
+      <stop offset="35%" stop-color="#d0af6b"/>
+      <stop offset="70%" stop-color="#9e7b35"/>
+      <stop offset="100%" stop-color="#e5cd97"/>
+    </linearGradient>
+    <linearGradient id="leatherDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#34363c"/>
+      <stop offset="55%" stop-color="#1e2024"/>
+      <stop offset="100%" stop-color="#121316"/>
+    </linearGradient>
+    <filter id="softShadow" x="-20%" y="-20%" width="150%" height="150%">
+      <feDropShadow dx="14" dy="22" stdDeviation="16" flood-color="#2c251b" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="800" fill="url(#stoneBg)"/>
+  <line x1="0" y1="600" x2="800" y2="540" stroke="#c8bba4" stroke-width="1.5" opacity="0.55"/>
+
+  <g filter="url(#softShadow)">
+    <!-- Braided Charcoal Leather Ring (Back Arc) -->
+    <ellipse cx="400" cy="395" rx="220" ry="185" fill="none" stroke="#1b1d21" stroke-width="46"/>
+    <ellipse cx="400" cy="395" rx="220" ry="185" fill="none" stroke="#2f3238" stroke-width="34" stroke-dasharray="18 14"/>
+    <ellipse cx="400" cy="395" rx="220" ry="185" fill="none" stroke="#3f424a" stroke-width="14" stroke-dasharray="12 20" stroke-dashoffset="10"/>
+    <!-- Inner subtle warm highlight -->
+    <ellipse cx="400" cy="395" rx="198" ry="163" fill="none" stroke="#141518" stroke-width="5"/>
+
+    <!-- Twin-Bar Champagne Gold Magnetic Clasp (Bottom Center) -->
+    <g transform="translate(400 578)">
+      <!-- Left & right leather collars -->
+      <rect x="-98" y="-26" width="22" height="52" rx="6" fill="url(#goldClasp)"/>
+      <rect x="76" y="-26" width="22" height="52" rx="6" fill="url(#goldClasp)"/>
+      <!-- Main architectural clasp body -->
+      <rect x="-78" y="-29" width="156" height="58" rx="14" fill="url(#goldClasp)"/>
+      <!-- Center charcoal twin seam -->
+      <rect x="-5" y="-29" width="10" height="58" fill="#1e2024"/>
+      <line x1="-54" y1="-9" x2="-18" y2="-9" stroke="#997631" stroke-width="2.5" stroke-linecap="round"/>
+      <line x1="-54" y1="9" x2="-18" y2="9" stroke="#997631" stroke-width="2.5" stroke-linecap="round"/>
+      <line x1="18" y1="-9" x2="54" y2="-9" stroke="#997631" stroke-width="2.5" stroke-linecap="round"/>
+      <line x1="18" y1="9" x2="54" y2="9" stroke="#997631" stroke-width="2.5" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>

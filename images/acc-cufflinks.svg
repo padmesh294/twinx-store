@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="Signet Champagne Gold and Charcoal Cufflinks">
+  <defs>
+    <radialGradient id="stoneBg" cx="35%" cy="28%" r="80%">
+      <stop offset="0%" stop-color="#f7f2e7"/>
+      <stop offset="55%" stop-color="#ebe1cf"/>
+      <stop offset="100%" stop-color="#d8ccb7"/>
+    </radialGradient>
+    <linearGradient id="plinthTop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8f4ea"/>
+      <stop offset="100%" stop-color="#e7ddcb"/>
+    </linearGradient>
+    <linearGradient id="goldFrame" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f5e7c4"/>
+      <stop offset="35%" stop-color="#d1b06c"/>
+      <stop offset="68%" stop-color="#9b7832"/>
+      <stop offset="100%" stop-color="#e6cf99"/>
+    </linearGradient>
+    <linearGradient id="goldInnerBevel" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#9b7832"/>
+      <stop offset="50%" stop-color="#ead5a2"/>
+      <stop offset="100%" stop-color="#b59148"/>
+    </linearGradient>
+    <linearGradient id="onyxCenter" x1="20%" y1="10%" x2="85%" y2="90%">
+      <stop offset="0%" stop-color="#35373d"/>
+      <stop offset="50%" stop-color="#1e2024"/>
+      <stop offset="100%" stop-color="#111215"/>
+    </linearGradient>
+    <filter id="softShadow" x="-20%" y="-20%" width="150%" height="150%">
+      <feDropShadow dx="16" dy="24" stdDeviation="16" flood-color="#2c251b" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="800" fill="url(#stoneBg)"/>
+  <!-- Travertine Stone Plinth -->
+  <polygon points="110,490 430,360 720,475 395,625" fill="url(#plinthTop)" filter="url(#softShadow)"/>
+  <polygon points="110,490 395,625 395,675 110,540" fill="#d8cbb5"/>
+  <polygon points="395,625 720,475 720,525 395,675" fill="#c9baa1"/>
+
+  <!-- Cufflink 1 (Left Upright Angled) -->
+  <g transform="translate(290 385) rotate(-18)" filter="url(#softShadow)">
+    <!-- Toggle Post behind -->
+    <path d="M-12 75 L-18 118 L24 128 L28 114 L4 108 L8 75 Z" fill="url(#goldInnerBevel)"/>
+    <!-- Outer Beveled Square -->
+    <rect x="-82" y="-82" width="164" height="164" rx="22" fill="url(#goldFrame)"/>
+    <rect x="-70" y="-70" width="140" height="140" rx="16" fill="url(#goldInnerBevel)"/>
+    <!-- Charcoal Onyx Inlay -->
+    <rect x="-56" y="-56" width="112" height="112" rx="11" fill="url(#onyxCenter)"/>
+    <!-- Twin hairline champagne inlay bars -->
+    <line x1="-22" y1="-8" x2="22" y2="-8" stroke="#d9ba79" stroke-width="3" stroke-linecap="round"/>
+    <line x1="-22" y1="8" x2="22" y2="8" stroke="#d9ba79" stroke-width="3" stroke-linecap="round"/>
+  </g>
+
+  <!-- Cufflink 2 (Right Resting) -->
+  <g transform="translate(495 445) rotate(16)" filter="url(#softShadow)">
+    <path d="M-14 75 L-22 112 L20 124 L26 110 L4 104 L6 75 Z" fill="url(#goldInnerBevel)"/>
+    <rect x="-80" y="-80" width="160" height="160" rx="22" fill="url(#goldFrame)"/>
+    <rect x="-68" y="-68" width="136" height="136" rx="16" fill="url(#goldInnerBevel)"/>
+    <rect x="-54" y="-54" width="108" height="108" rx="11" fill="url(#onyxCenter)"/>
+    <line x1="-22" y1="-8" x2="22" y2="-8" stroke="#d9ba79" stroke-width="3" stroke-linecap="round"/>
+    <line x1="-22" y1="8" x2="22" y2="8" stroke="#d9ba79" stroke-width="3" stroke-linecap="round"/>
+  </g>
+</svg>
